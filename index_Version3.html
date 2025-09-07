@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Alexis Yair Chi Jiménez - Portafolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <button onclick="switchLanguage('es')">Español</button>
+        <button onclick="switchLanguage('en')">English</button>
+    </nav>
+    <header>
+        <h1 id="name">Alexis Yair Chi Jiménez</h1>
+        <p id="profession">Licenciado en Innovación de Negocios y Mercadotecnia</p>
+    </header>
+    <section id="profile">
+        <h2 id="profile-title">Perfil</h2>
+        <p id="profile-text">
+            Especialista en Marketing Digital con tres años de experiencia en la creación y gestión de identidad de marca en el ámbito digital.<br>
+            Especializado en el desarrollo de contenido visual atractivo y estratégico para fortalecer la presencia de marcas en plataformas digitales.<br>
+            Gestión estratégica de redes sociales para emprendedores y negocios locales, optimizando su identidad corporativa y fortaleciendo su presencia digital.
+        </p>
+    </section>
+    <section id="experience">
+        <h2 id="experience-title">Experiencia laboral</h2>
+        <ul id="experience-list">
+            <li><strong>Freelancer (2021 - 2022):</strong> Creación y gestión de estrategias de contenido, campañas publicitarias y organización de eventos. Desarrollo de comunicación digital para incrementar el engagement y el alcance de marca.</li>
+            <li><strong>Community Manager – La Cueva del Guampa (2022 - 2025):</strong> Desarrollo y ejecución de estrategias de marketing para Grupo MHA. Colaboración en campañas publicitarias para Audi, Cupra, SEAT y Volkswagen.</li>
+            <li><strong>Servicio Social como Asistente de Mercadotecnia – Grupo MHA (2024):</strong> Desarrollo y supervisión de estrategias de social media. Coordinación de equipo, campañas, contenido y social listening para optimizar el desempeño digital de múltiples marcas.</li>
+            <li><strong>Social Media Manager – La Luna de Teodoro (2025 - Actualidad):</strong> Coordinación de estrategias digitales y gestión de contenido para diversas marcas.</li>
+        </ul>
+    </section>
+    <section id="education">
+        <h2 id="education-title">Educación</h2>
+        <ul id="education-list">
+            <li><strong>2022:</strong> TSU en Desarrollo de Negocios, Área Mercadotecnia<br>Universidad Tecnológica de Cancún | B.I.S</li>
+            <li><strong>2024:</strong> Licenciatura en Innovación de Negocios y Mercadotecnia<br>Universidad Tecnológica de Cancún | B.I.S</li>
+        </ul>
+    </section>
+    <section id="courses">
+        <h2 id="courses-title">Cursos y certificaciones</h2>
+        <ul id="courses-list">
+            <li>Inteligencia Artificial para la Vida y el Trabajo | Red por la Ciberseguridad</li>
+            <li>Inteligencia Artificial para Marketing y Ventas | Red por la Ciberseguridad</li>
+            <li>ExperiencIA LATAM | Microsoft</li>
+            <li>Publicidad en Redes Sociales | Santander Open Academy</li>
+            <li>SEO y Content Marketing | Santander Open Academy</li>
+            <li>Certificado de Inglés TOEFL B1 (2024)</li>
+        </ul>
+    </section>
+    <section id="skills">
+        <h2 id="skills-title">Habilidades</h2>
+        <ul id="skills-list">
+            <li>Gestión de Social Media y marcas, planificación, ejecución de estrategias digitales y administración de presupuesto de marketing.</li>
+            <li>Implementación de inteligencia artificial en marketing y ventas.</li>
+            <li>Coordinación de equipos de marketing (diseño).</li>
+            <li>Creación de contenido para plataformas digitales con cámara propia (SONY ZV-E10).</li>
+            <li>Gestión de campañas publicitarias digitales y mailing con Mailchimp.</li>
+            <li>Dominio de Microsoft Office (Word, Excel, PowerPoint).</li>
+            <li>Uso profesional de Meta Business Suite.</li>
+            <li>Análisis de métricas y desarrollo de reportes para optimización de resultados.</li>
+            <li>Comunicación estratégica, seguimiento de KPIs, manejo de crisis y reputación digital.</li>
+            <li>Coordinación de eventos y producción de contenido para plataformas digitales.</li>
+            <li>Detección de oportunidades de mejora en procesos internos.</li>
+        </ul>
+    </section>
+    <section id="contact">
+        <h2 id="contact-title">Contacto</h2>
+        <p id="contact-phone">Teléfono: +52 9982203985</p>
+        <p id="contact-email">Correo Electrónico: alexisyair000@gmail.com</p>
+        <p id="contact-social">
+            Instagram: <a href="https://instagram.com/monzter.exe" target="_blank">@monzter.exe</a> <br>
+            LinkedIn: <a href="https://www.linkedin.com/in/alexis-jimenez/" target="_blank">Alexis Jiménez</a>
+        </p>
+        <p id="contact-location">Ubicación: Cancún, México</p>
+    </section>
+    <section id="extra">
+        <h2 id="extra-title">Datos adicionales</h2>
+        <p id="extra-data">
+            Cédula profesional: 14968638 <br>
+            Edad: 24 años
+        </p>
+    </section>
+    <script>
+        function switchLanguage(lang) {
+            if(lang === 'es') {
+                document.getElementById("profession").textContent = "Licenciado en Innovación de Negocios y Mercadotecnia";
+                document.getElementById("profile-title").textContent = "Perfil";
+                document.getElementById("profile-text").innerHTML =
+                    "Especialista en Marketing Digital con tres años de experiencia en la creación y gestión de identidad de marca en el ámbito digital.<br>" +
+                    "Especializado en el desarrollo de contenido visual atractivo y estratégico para fortalecer la presencia de marcas en plataformas digitales.<br>" +
+                    "Gestión estratégica de redes sociales para emprendedores y negocios locales, optimizando su identidad corporativa y fortaleciendo su presencia digital.";
+                document.getElementById("experience-title").textContent = "Experiencia laboral";
+                document.getElementById("experience-list").innerHTML = `
+                    <li><strong>Freelancer (2021 - 2022):</strong> Creación y gestión de estrategias de contenido, campañas publicitarias y organización de eventos. Desarrollo de comunicación digital para incrementar el engagement y el alcance de marca.</li>
+                    <li><strong>Community Manager – La Cueva del Guampa (2022 - 2025):</strong> Desarrollo y ejecución de estrategias de marketing para Grupo MHA. Colaboración en campañas publicitarias para Audi, Cupra, SEAT y Volkswagen.</li>
+                    <li><strong>Servicio Social como Asistente de Mercadotecnia – Grupo MHA (2024):</strong> Desarrollo y supervisión de estrategias de social media. Coordinación de equipo, campañas, contenido y social listening para optimizar el desempeño digital de múltiples marcas.</li>
+                    <li><strong>Social Media Manager – La Luna de Teodoro (2025 - Actualidad):</strong> Coordinación de estrategias digitales y gestión de contenido para diversas marcas.</li>
+                `;
+                document.getElementById("education-title").textContent = "Educación";
+                document.getElementById("education-list").innerHTML = `
+                    <li><strong>2022:</strong> TSU en Desarrollo de Negocios, Área Mercadotecnia<br>Universidad Tecnológica de Cancún | B.I.S</li>
+                    <li><strong>2024:</strong> Licenciatura en Innovación de Negocios y Mercadotecnia<br>Universidad Tecnológica de Cancún | B.I.S</li>
+                `;
+                document.getElementById("courses-title").textContent = "Cursos y certificaciones";
+                document.getElementById("courses-list").innerHTML = `
+                    <li>Inteligencia Artificial para la Vida y el Trabajo | Red por la Ciberseguridad</li>
+                    <li>Inteligencia Artificial para Marketing y Ventas | Red por la Ciberseguridad</li>
+                    <li>ExperiencIA LATAM | Microsoft</li>
+                    <li>Publicidad en Redes Sociales | Santander Open Academy</li>
+                    <li>SEO y Content Marketing | Santander Open Academy</li>
+                    <li>Certificado de Inglés TOEFL B1 (2024)</li>
+                `;
+                document.getElementById("skills-title").textContent = "Habilidades";
+                document.getElementById("skills-list").innerHTML = `
+                    <li>Gestión de Social Media y marcas, planificación, ejecución de estrategias digitales y administración de presupuesto de marketing.</li>
+                    <li>Implementación de inteligencia artificial en marketing y ventas.</li>
+                    <li>Coordinación de equipos de marketing (diseño).</li>
+                    <li>Creación de contenido para plataformas digitales con cámara propia (SONY ZV-E10).</li>
+                    <li>Gestión de campañas publicitarias digitales y mailing con Mailchimp.</li>
+                    <li>Dominio de Microsoft Office (Word, Excel, PowerPoint).</li>
+                    <li>Uso profesional de Meta Business Suite.</li>
+                    <li>Análisis de métricas y desarrollo de reportes para optimización de resultados.</li>
+                    <li>Comunicación estratégica, seguimiento de KPIs, manejo de crisis y reputación digital.</li>
+                    <li>Coordinación de eventos y producción de contenido para plataformas digitales.</li>
+                    <li>Detección de oportunidades de mejora en procesos internos.</li>
+                `;
+                document.getElementById("contact-title").textContent = "Contacto";
+                document.getElementById("contact-phone").textContent = "Teléfono: +52 9982203985";
+                document.getElementById("contact-email").textContent = "Correo Electrónico: alexisyair000@gmail.com";
+                document.getElementById("contact-social").innerHTML =
+                    'Instagram: <a href="https://instagram.com/monzter.exe" target="_blank">@monzter.exe</a> <br>' +
+                    'LinkedIn: <a href="https://www.linkedin.com/in/alexis-jimenez/" target="_blank">Alexis Jiménez</a>';
+                document.getElementById("contact-location").textContent = "Ubicación: Cancún, México";
+                document.getElementById("extra-title").textContent = "Datos adicionales";
+                document.getElementById("extra-data").innerHTML =
+                    "Cédula profesional: 14968638 <br>" +
+                    "Edad: 24 años";
+            } else {
+                document.getElementById("profession").textContent = "Bachelor in Business Innovation and Marketing";
+                document.getElementById("profile-title").textContent = "Profile";
+                document.getElementById("profile-text").innerHTML =
+                    "Digital Marketing Specialist with three years of experience in brand identity creation and management in the digital space.<br>" +
+                    "Specialized in developing visually appealing and strategic content to strengthen brand presence across digital platforms.<br>" +
+                    "Strategic management of social media for entrepreneurs and local businesses, optimizing corporate identity and strengthening digital presence.";
+                document.getElementById("experience-title").textContent = "Work Experience";
+                document.getElementById("experience-list").innerHTML = `
+                    <li><strong>Freelancer (2021 - 2022):</strong> Creation and management of content strategies, advertising campaigns, and event organization. Developed digital communication to increase engagement and brand reach.</li>
+                    <li><strong>Community Manager – La Cueva del Guampa (2022 - 2025):</strong> Developed and executed marketing strategies for Grupo MHA. Collaborated in advertising campaigns for Audi, Cupra, SEAT, and Volkswagen.</li>
+                    <li><strong>Marketing Assistant (Social Service) – Grupo MHA (2024):</strong> Developed and supervised social media strategies. Team coordination, campaign management, content creation, and social listening to optimize digital performance for multiple brands.</li>
+                    <li><strong>Social Media Manager – La Luna de Teodoro (2025 - Present):</strong> Coordinated digital strategies and content management for various brands.</li>
+                `;
+                document.getElementById("education-title").textContent = "Education";
+                document.getElementById("education-list").innerHTML = `
+                    <li><strong>2022:</strong> Associate Degree in Business Development, Marketing<br>Universidad Tecnológica de Cancún | B.I.S</li>
+                    <li><strong>2024:</strong> Bachelor in Business Innovation and Marketing<br>Universidad Tecnológica de Cancún | B.I.S</li>
+                `;
+                document.getElementById("courses-title").textContent = "Courses & Certifications";
+                document.getElementById("courses-list").innerHTML = `
+                    <li>Artificial Intelligence for Life and Work | Red por la Ciberseguridad</li>
+                    <li>Artificial Intelligence for Marketing and Sales | Red por la Ciberseguridad</li>
+                    <li>ExperiencIA LATAM | Microsoft</li>
+                    <li>Social Media Advertising | Santander Open Academy</li>
+                    <li>SEO and Content Marketing | Santander Open Academy</li>
+                    <li>TOEFL English Certificate B1 (2024)</li>
+                `;
+                document.getElementById("skills-title").textContent = "Skills";
+                document.getElementById("skills-list").innerHTML = `
+                    <li>Social Media and brand management, planning, execution of digital strategies, and marketing budget administration.</li>
+                    <li>Implementation of artificial intelligence in marketing and sales.</li>
+                    <li>Marketing team coordination (design).</li>
+                    <li>Content creation for digital platforms with own camera (SONY ZV-E10).</li>
+                    <li>Management of digital advertising campaigns and mailing with Mailchimp.</li>
+                    <li>Proficient in Microsoft Office (Word, Excel, PowerPoint).</li>
+                    <li>Professional use of Meta Business Suite.</li>
+                    <li>Metrics analysis and report development for result optimization.</li>
+                    <li>Strategic communication, KPI tracking, crisis management, and digital reputation.</li>
+                    <li>Event coordination and content production for digital platforms.</li>
+                    <li>Detection of improvement opportunities in internal processes.</li>
+                `;
+                document.getElementById("contact-title").textContent = "Contact";
+                document.getElementById("contact-phone").textContent = "Phone: +52 9982203985";
+                document.getElementById("contact-email").textContent = "Email: alexisyair000@gmail.com";
+                document.getElementById("contact-social").innerHTML =
+                    'Instagram: <a href="https://instagram.com/monzter.exe" target="_blank">@monzter.exe</a> <br>' +
+                    'LinkedIn: <a href="https://www.linkedin.com/in/alexis-jimenez/" target="_blank">Alexis Jiménez</a>';
+                document.getElementById("contact-location").textContent = "Location: Cancún, México";
+                document.getElementById("extra-title").textContent = "Additional Information";
+                document.getElementById("extra-data").innerHTML =
+                    "Professional ID: 14968638 <br>" +
+                    "Age: 24 years old";
+            }
+        }
+    </script>
+</body>
+</html>
